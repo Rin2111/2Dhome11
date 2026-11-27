@@ -1,0 +1,595 @@
+﻿# Default ignored files
+/shelf/
+/workspace.xml
+# Editor-based HTTP Client requests
+/httpRequests/
+# Rider ignored files
+/modules.xml
+/contentModel.xml
+/projectSettingsUpdater.xml
+/.idea.2Dhome11.iml
+# Ignored default folder with query files
+/queries/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+# Unity 暫存、快取與建置輸出
+[Ll]ibrary/
+[Ll]ogs/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Aa]sset[Ss]toreTools/
+[Mm]emoryCaptures/
+
+# Visual Studio / Rider 個人與編譯檔
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# 打包檔與系統雜檔
+*.apk
+*.aab
+*.exe
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+/UserSettings/Layouts/default-6000.dwlt
+/UserSettings/EditorUserSettings.asset
+/UserSettings/HierarchyWindow.settings
+/UserSettings/PlayModeUserSettings.asset
+/UserSettings/Search.index
+/UserSettings/Search.settings
+/ProjectSettings/Packages/com.unity.learn.iet-framework/Settings.json
+/ProjectSettings/PhysicsCoreProjectSettings2D.asset
+/ProjectSettings/ProjectAuditorSettings.asset
+/ProjectSettings/SceneTemplateSettings.json
+/Assets/_Recovery/0.unity
+/Assets/_Recovery/0.unity.meta
+/Assets/ArT/Animation/Enemy.controller
+/Assets/ArT/Animation/Enemy.controller.meta
+/Assets/ArT/Animation/EnemyRun.anim
+/Assets/ArT/Animation/EnemyRun.anim.meta
+/Assets/ArT/Animation/New Animator Controller.controller
+/Assets/ArT/Animation/New Animator Controller.controller.meta
+/Assets/ArT/Animation/PlayerIdle.anim
+/Assets/ArT/Animation/PlayerIdle.anim.meta
+/Assets/ArT/Animation/PlayerRun.anim
+/Assets/ArT/Animation/PlayerRun.anim.meta
+/Assets/ArT/Characters/eagle/Previews/attack.gif
+/Assets/ArT/Characters/eagle/Previews/attack.gif.meta
+/Assets/ArT/Characters/eagle/Sprites/attack/eagle-attack-1.png
+/Assets/ArT/Characters/eagle/Sprites/attack/eagle-attack-1.png.meta
+/Assets/ArT/Characters/eagle/Sprites/attack/eagle-attack-2.png
+/Assets/ArT/Characters/eagle/Sprites/attack/eagle-attack-2.png.meta
+/Assets/ArT/Characters/eagle/Sprites/attack/eagle-attack-3.png
+/Assets/ArT/Characters/eagle/Sprites/attack/eagle-attack-3.png.meta
+/Assets/ArT/Characters/eagle/Sprites/attack/eagle-attack-4.png
+/Assets/ArT/Characters/eagle/Sprites/attack/eagle-attack-4.png.meta
+/Assets/ArT/Characters/eagle/Sprites/attack.meta
+/Assets/ArT/Characters/eagle/Spritesheets/eagle-attack.png
+/Assets/ArT/Characters/eagle/Spritesheets/eagle-attack.png.meta
+/Assets/ArT/Characters/eagle/Previews.meta
+/Assets/ArT/Characters/eagle/Sprites.meta
+/Assets/ArT/Characters/eagle/Spritesheets.meta
+/Assets/ArT/Characters/Foxy/climb/sprites/f-01.png
+/Assets/ArT/Characters/Foxy/climb/sprites/f-01.png.meta
+/Assets/ArT/Characters/Foxy/climb/sprites/f-02.png
+/Assets/ArT/Characters/Foxy/climb/sprites/f-02.png.meta
+/Assets/ArT/Characters/Foxy/climb/sprites/f-03.png
+/Assets/ArT/Characters/Foxy/climb/sprites/f-03.png.meta
+/Assets/ArT/Characters/Foxy/climb/sprites/f-04.png
+/Assets/ArT/Characters/Foxy/climb/sprites/f-04.png.meta
+/Assets/ArT/Characters/Foxy/climb/preview.gif
+/Assets/ArT/Characters/Foxy/climb/preview.gif.meta
+/Assets/ArT/Characters/Foxy/climb/sprites.meta
+/Assets/ArT/Characters/Foxy/climb/spritesheet.png
+/Assets/ArT/Characters/Foxy/climb/spritesheet.png.meta
+/Assets/ArT/Characters/Foxy/crouch/sprites/f-01.png
+/Assets/ArT/Characters/Foxy/crouch/sprites/f-01.png.meta
+/Assets/ArT/Characters/Foxy/crouch/sprites/f-02.png
+/Assets/ArT/Characters/Foxy/crouch/sprites/f-02.png.meta
+/Assets/ArT/Characters/Foxy/crouch/sprites/f-03.png
+/Assets/ArT/Characters/Foxy/crouch/sprites/f-03.png.meta
+/Assets/ArT/Characters/Foxy/crouch/preview.gif
+/Assets/ArT/Characters/Foxy/crouch/preview.gif.meta
+/Assets/ArT/Characters/Foxy/crouch/sprites.meta
+/Assets/ArT/Characters/Foxy/crouch/spritesheet.png
+/Assets/ArT/Characters/Foxy/crouch/spritesheet.png.meta
+/Assets/ArT/Characters/Foxy/Dizzy/sprites/f-01.png
+/Assets/ArT/Characters/Foxy/Dizzy/sprites/f-01.png.meta
+/Assets/ArT/Characters/Foxy/Dizzy/sprites/f-02.png
+/Assets/ArT/Characters/Foxy/Dizzy/sprites/f-02.png.meta
+/Assets/ArT/Characters/Foxy/Dizzy/sprites/f-03.png
+/Assets/ArT/Characters/Foxy/Dizzy/sprites/f-03.png.meta
+/Assets/ArT/Characters/Foxy/Dizzy/sprites/f-04.png
+/Assets/ArT/Characters/Foxy/Dizzy/sprites/f-04.png.meta
+/Assets/ArT/Characters/Foxy/Dizzy/sprites/f-05.png
+/Assets/ArT/Characters/Foxy/Dizzy/sprites/f-05.png.meta
+/Assets/ArT/Characters/Foxy/Dizzy/sprites/f-06.png
+/Assets/ArT/Characters/Foxy/Dizzy/sprites/f-06.png.meta
+/Assets/ArT/Characters/Foxy/Dizzy/preview.gif
+/Assets/ArT/Characters/Foxy/Dizzy/preview.gif.meta
+/Assets/ArT/Characters/Foxy/Dizzy/sprites.meta
+/Assets/ArT/Characters/Foxy/Dizzy/spritesheet.png
+/Assets/ArT/Characters/Foxy/Dizzy/spritesheet.png.meta
+/Assets/ArT/Characters/Foxy/hurt/sprites/f-01.png
+/Assets/ArT/Characters/Foxy/hurt/sprites/f-01.png.meta
+/Assets/ArT/Characters/Foxy/hurt/sprites/f-02.png
+/Assets/ArT/Characters/Foxy/hurt/sprites/f-02.png.meta
+/Assets/ArT/Characters/Foxy/hurt/preview.gif
+/Assets/ArT/Characters/Foxy/hurt/preview.gif.meta
+/Assets/ArT/Characters/Foxy/hurt/sprites.meta
+/Assets/ArT/Characters/Foxy/hurt/spritesheet.png
+/Assets/ArT/Characters/Foxy/hurt/spritesheet.png.meta
+/Assets/ArT/Characters/Foxy/Hurt2/sprites/f-01.png
+/Assets/ArT/Characters/Foxy/Hurt2/sprites/f-01.png.meta
+/Assets/ArT/Characters/Foxy/Hurt2/preview.gif
+/Assets/ArT/Characters/Foxy/Hurt2/preview.gif.meta
+/Assets/ArT/Characters/Foxy/Hurt2/sprites.meta
+/Assets/ArT/Characters/Foxy/Hurt2/spritesheet.png
+/Assets/ArT/Characters/Foxy/Hurt2/spritesheet.png.meta
+/Assets/ArT/Characters/Foxy/idle/sprites/f-01.png
+/Assets/ArT/Characters/Foxy/idle/sprites/f-01.png.meta
+/Assets/ArT/Characters/Foxy/idle/sprites/f-02.png
+/Assets/ArT/Characters/Foxy/idle/sprites/f-02.png.meta
+/Assets/ArT/Characters/Foxy/idle/sprites/f-03.png
+/Assets/ArT/Characters/Foxy/idle/sprites/f-03.png.meta
+/Assets/ArT/Characters/Foxy/idle/sprites/f-04.png
+/Assets/ArT/Characters/Foxy/idle/sprites/f-04.png.meta
+/Assets/ArT/Characters/Foxy/idle/New Animation.anim
+/Assets/ArT/Characters/Foxy/idle/New Animation.anim.meta
+/Assets/ArT/Characters/Foxy/idle/preview.gif
+/Assets/ArT/Characters/Foxy/idle/preview.gif.meta
+/Assets/ArT/Characters/Foxy/idle/sprites.meta
+/Assets/ArT/Characters/Foxy/idle/spritesheet.png
+/Assets/ArT/Characters/Foxy/idle/spritesheet.png.meta
+/Assets/ArT/Characters/Foxy/jump/sprites/f-01.png
+/Assets/ArT/Characters/Foxy/jump/sprites/f-01.png.meta
+/Assets/ArT/Characters/Foxy/jump/sprites/f-02.png
+/Assets/ArT/Characters/Foxy/jump/sprites/f-02.png.meta
+/Assets/ArT/Characters/Foxy/jump/preview.gif
+/Assets/ArT/Characters/Foxy/jump/preview.gif.meta
+/Assets/ArT/Characters/Foxy/jump/sprites.meta
+/Assets/ArT/Characters/Foxy/jump/spritesheet.png
+/Assets/ArT/Characters/Foxy/jump/spritesheet.png.meta
+/Assets/ArT/Characters/Foxy/LookUp/sprites/f-01.png
+/Assets/ArT/Characters/Foxy/LookUp/sprites/f-01.png.meta
+/Assets/ArT/Characters/Foxy/LookUp/preview.gif
+/Assets/ArT/Characters/Foxy/LookUp/preview.gif.meta
+/Assets/ArT/Characters/Foxy/LookUp/sprites.meta
+/Assets/ArT/Characters/Foxy/LookUp/spritesheet.png
+/Assets/ArT/Characters/Foxy/LookUp/spritesheet.png.meta
+/Assets/ArT/Characters/Foxy/Roll/sprites/f-01.png
+/Assets/ArT/Characters/Foxy/Roll/sprites/f-01.png.meta
+/Assets/ArT/Characters/Foxy/Roll/sprites/f-02.png
+/Assets/ArT/Characters/Foxy/Roll/sprites/f-02.png.meta
+/Assets/ArT/Characters/Foxy/Roll/sprites/f-03.png
+/Assets/ArT/Characters/Foxy/Roll/sprites/f-03.png.meta
+/Assets/ArT/Characters/Foxy/Roll/sprites/f-04.png
+/Assets/ArT/Characters/Foxy/Roll/sprites/f-04.png.meta
+/Assets/ArT/Characters/Foxy/Roll/preview.gif
+/Assets/ArT/Characters/Foxy/Roll/preview.gif.meta
+/Assets/ArT/Characters/Foxy/Roll/sprites.meta
+/Assets/ArT/Characters/Foxy/Roll/spritesheet.png
+/Assets/ArT/Characters/Foxy/Roll/spritesheet.png.meta
+/Assets/ArT/Characters/Foxy/run/sprites/f-01.png
+/Assets/ArT/Characters/Foxy/run/sprites/f-01.png.meta
+/Assets/ArT/Characters/Foxy/run/sprites/f-02.png
+/Assets/ArT/Characters/Foxy/run/sprites/f-02.png.meta
+/Assets/ArT/Characters/Foxy/run/sprites/f-03.png
+/Assets/ArT/Characters/Foxy/run/sprites/f-03.png.meta
+/Assets/ArT/Characters/Foxy/run/sprites/f-04.png
+/Assets/ArT/Characters/Foxy/run/sprites/f-04.png.meta
+/Assets/ArT/Characters/Foxy/run/sprites/f-05.png
+/Assets/ArT/Characters/Foxy/run/sprites/f-05.png.meta
+/Assets/ArT/Characters/Foxy/run/sprites/f-06.png
+/Assets/ArT/Characters/Foxy/run/sprites/f-06.png.meta
+/Assets/ArT/Characters/Foxy/run/preview.gif
+/Assets/ArT/Characters/Foxy/run/preview.gif.meta
+/Assets/ArT/Characters/Foxy/run/sprites.meta
+/Assets/ArT/Characters/Foxy/run/spritesheet.png
+/Assets/ArT/Characters/Foxy/run/spritesheet.png.meta
+/Assets/ArT/Characters/Foxy/Victory/sprites/f-01.png
+/Assets/ArT/Characters/Foxy/Victory/sprites/f-01.png.meta
+/Assets/ArT/Characters/Foxy/Victory/preview.gif
+/Assets/ArT/Characters/Foxy/Victory/preview.gif.meta
+/Assets/ArT/Characters/Foxy/Victory/sprites.meta
+/Assets/ArT/Characters/Foxy/Victory/spritesheet.png
+/Assets/ArT/Characters/Foxy/Victory/spritesheet.png.meta
+/Assets/ArT/Characters/Foxy/Wall Grab/sprites/f-01.png
+/Assets/ArT/Characters/Foxy/Wall Grab/sprites/f-01.png.meta
+/Assets/ArT/Characters/Foxy/Wall Grab/sprites/f-02.png
+/Assets/ArT/Characters/Foxy/Wall Grab/sprites/f-02.png.meta
+/Assets/ArT/Characters/Foxy/Wall Grab/preview.gif
+/Assets/ArT/Characters/Foxy/Wall Grab/preview.gif.meta
+/Assets/ArT/Characters/Foxy/Wall Grab/sprites.meta
+/Assets/ArT/Characters/Foxy/Wall Grab/spritesheet.png
+/Assets/ArT/Characters/Foxy/Wall Grab/spritesheet.png.meta
+/Assets/ArT/Characters/Foxy/atlas.png
+/Assets/ArT/Characters/Foxy/atlas.png.meta
+/Assets/ArT/Characters/Foxy/climb.meta
+/Assets/ArT/Characters/Foxy/crouch.meta
+/Assets/ArT/Characters/Foxy/Dizzy.meta
+/Assets/ArT/Characters/Foxy/Foxy.ase
+/Assets/ArT/Characters/Foxy/Foxy.ase.meta
+/Assets/ArT/Characters/Foxy/hurt.meta
+/Assets/ArT/Characters/Foxy/Hurt2.meta
+/Assets/ArT/Characters/Foxy/idle.meta
+/Assets/ArT/Characters/Foxy/jump.meta
+/Assets/ArT/Characters/Foxy/LookUp.meta
+/Assets/ArT/Characters/Foxy/Roll.meta
+/Assets/ArT/Characters/Foxy/run.meta
+/Assets/ArT/Characters/Foxy/Victory.meta
+/Assets/ArT/Characters/Foxy/Wall Grab.meta
+/Assets/ArT/Characters/frog/Previews/idle.gif
+/Assets/ArT/Characters/frog/Previews/idle.gif.meta
+/Assets/ArT/Characters/frog/Previews/jump.gif
+/Assets/ArT/Characters/frog/Previews/jump.gif.meta
+/Assets/ArT/Characters/frog/Sprites/idle/frog-idle-1.png
+/Assets/ArT/Characters/frog/Sprites/idle/frog-idle-1.png.meta
+/Assets/ArT/Characters/frog/Sprites/idle/frog-idle-2.png
+/Assets/ArT/Characters/frog/Sprites/idle/frog-idle-2.png.meta
+/Assets/ArT/Characters/frog/Sprites/idle/frog-idle-3.png
+/Assets/ArT/Characters/frog/Sprites/idle/frog-idle-3.png.meta
+/Assets/ArT/Characters/frog/Sprites/idle/frog-idle-4.png
+/Assets/ArT/Characters/frog/Sprites/idle/frog-idle-4.png.meta
+/Assets/ArT/Characters/frog/Sprites/jump/frog-jump-1.png
+/Assets/ArT/Characters/frog/Sprites/jump/frog-jump-1.png.meta
+/Assets/ArT/Characters/frog/Sprites/jump/frog-jump-2.png
+/Assets/ArT/Characters/frog/Sprites/jump/frog-jump-2.png.meta
+/Assets/ArT/Characters/frog/Sprites/idle.meta
+/Assets/ArT/Characters/frog/Sprites/jump.meta
+/Assets/ArT/Characters/frog/Spritesheets/frog-idle.png
+/Assets/ArT/Characters/frog/Spritesheets/frog-idle.png.meta
+/Assets/ArT/Characters/frog/Spritesheets/frog-jump.png
+/Assets/ArT/Characters/frog/Spritesheets/frog-jump.png.meta
+/Assets/ArT/Characters/frog/Previews.meta
+/Assets/ArT/Characters/frog/Sprites.meta
+/Assets/ArT/Characters/frog/Spritesheets.meta
+/Assets/ArT/Characters/Opossum/opossum/opossum-1.png
+/Assets/ArT/Characters/Opossum/opossum/opossum-1.png.meta
+/Assets/ArT/Characters/Opossum/opossum/opossum-2.png
+/Assets/ArT/Characters/Opossum/opossum/opossum-2.png.meta
+/Assets/ArT/Characters/Opossum/opossum/opossum-3.png
+/Assets/ArT/Characters/Opossum/opossum/opossum-3.png.meta
+/Assets/ArT/Characters/Opossum/opossum/opossum-4.png
+/Assets/ArT/Characters/Opossum/opossum/opossum-4.png.meta
+/Assets/ArT/Characters/Opossum/opossum/opossum-5.png
+/Assets/ArT/Characters/Opossum/opossum/opossum-5.png.meta
+/Assets/ArT/Characters/Opossum/opossum/opossum-6.png
+/Assets/ArT/Characters/Opossum/opossum/opossum-6.png.meta
+/Assets/ArT/Characters/Opossum/opossum.meta
+/Assets/ArT/Characters/Opossum/preview.gif
+/Assets/ArT/Characters/Opossum/preview.gif.meta
+/Assets/ArT/Characters/Opossum/spritesheet.png
+/Assets/ArT/Characters/Opossum/spritesheet.png.meta
+/Assets/ArT/Characters/eagle.meta
+/Assets/ArT/Characters/Foxy.meta
+/Assets/ArT/Characters/frog.meta
+/Assets/ArT/Characters/Opossum.meta
+/Assets/ArT/environment/Background/back.png
+/Assets/ArT/environment/Background/back.png.meta
+/Assets/ArT/environment/Background/middle.png
+/Assets/ArT/environment/Background/middle.png.meta
+/Assets/ArT/environment/Background/props.png
+/Assets/ArT/environment/Background/props.png.meta
+/Assets/ArT/environment/Props/big-crate.png
+/Assets/ArT/environment/Props/big-crate.png.meta
+/Assets/ArT/environment/Props/block.png
+/Assets/ArT/environment/Props/block.png.meta
+/Assets/ArT/environment/Props/block-big.png
+/Assets/ArT/environment/Props/block-big.png.meta
+/Assets/ArT/environment/Props/bush.png
+/Assets/ArT/environment/Props/bush.png.meta
+/Assets/ArT/environment/Props/crank-down.png
+/Assets/ArT/environment/Props/crank-down.png.meta
+/Assets/ArT/environment/Props/crank-up.png
+/Assets/ArT/environment/Props/crank-up.png.meta
+/Assets/ArT/environment/Props/crate.png
+/Assets/ArT/environment/Props/crate.png.meta
+/Assets/ArT/environment/Props/door.png
+/Assets/ArT/environment/Props/door.png.meta
+/Assets/ArT/environment/Props/door-opened.png
+/Assets/ArT/environment/Props/door-opened.png.meta
+/Assets/ArT/environment/Props/face-block.png
+/Assets/ArT/environment/Props/face-block.png.meta
+/Assets/ArT/environment/Props/house.png
+/Assets/ArT/environment/Props/house.png.meta
+/Assets/ArT/environment/Props/palm.png
+/Assets/ArT/environment/Props/palm.png.meta
+/Assets/ArT/environment/Props/pine.png
+/Assets/ArT/environment/Props/pine.png.meta
+/Assets/ArT/environment/Props/plant-house.png
+/Assets/ArT/environment/Props/plant-house.png.meta
+/Assets/ArT/environment/Props/platform-long.png
+/Assets/ArT/environment/Props/platform-long.png.meta
+/Assets/ArT/environment/Props/rock.png
+/Assets/ArT/environment/Props/rock.png.meta
+/Assets/ArT/environment/Props/rock-1.png
+/Assets/ArT/environment/Props/rock-1.png.meta
+/Assets/ArT/environment/Props/rock-2.png
+/Assets/ArT/environment/Props/rock-2.png.meta
+/Assets/ArT/environment/Props/shrooms.png
+/Assets/ArT/environment/Props/shrooms.png.meta
+/Assets/ArT/environment/Props/sign.png
+/Assets/ArT/environment/Props/sign.png.meta
+/Assets/ArT/environment/Props/skulls.png
+/Assets/ArT/environment/Props/skulls.png.meta
+/Assets/ArT/environment/Props/small-platform.png
+/Assets/ArT/environment/Props/small-platform.png.meta
+/Assets/ArT/environment/Props/spike-skull.png
+/Assets/ArT/environment/Props/spike-skull.png.meta
+/Assets/ArT/environment/Props/spikes.png
+/Assets/ArT/environment/Props/spikes.png.meta
+/Assets/ArT/environment/Props/spikes-top.png
+/Assets/ArT/environment/Props/spikes-top.png.meta
+/Assets/ArT/environment/Props/straw-house.png
+/Assets/ArT/environment/Props/straw-house.png.meta
+/Assets/ArT/environment/Props/tree.png
+/Assets/ArT/environment/Props/tree.png.meta
+/Assets/ArT/environment/Props/tree-house.png
+/Assets/ArT/environment/Props/tree-house.png.meta
+/Assets/ArT/environment/Props/wooden-house.png
+/Assets/ArT/environment/Props/wooden-house.png.meta
+/Assets/ArT/environment/PSD/environment/environment.psd
+/Assets/ArT/environment/PSD/environment/environment.psd.meta
+/Assets/ArT/environment/PSD/MISC/title-screen.psd
+/Assets/ArT/environment/PSD/MISC/title-screen.psd.meta
+/Assets/ArT/environment/PSD/concepts.psd
+/Assets/ArT/environment/PSD/concepts.psd.meta
+/Assets/ArT/environment/PSD/environment.meta
+/Assets/ArT/environment/PSD/MISC.meta
+/Assets/ArT/environment/aseprite.ase
+/Assets/ArT/environment/aseprite.ase.meta
+/Assets/ArT/environment/Background.meta
+/Assets/ArT/environment/Props.meta
+/Assets/ArT/environment/PSD.meta
+/Assets/ArT/environment/tileset.png
+/Assets/ArT/environment/tileset.png.meta
+/Assets/ArT/Misc/Sunnyland FX/Previews/enemy-deadth.gif
+/Assets/ArT/Misc/Sunnyland FX/Previews/enemy-deadth.gif.meta
+/Assets/ArT/Misc/Sunnyland FX/Previews/item-feedback.gif
+/Assets/ArT/Misc/Sunnyland FX/Previews/item-feedback.gif.meta
+/Assets/ArT/Misc/Sunnyland FX/Sprites/enemy-death/enemy-death-1.png
+/Assets/ArT/Misc/Sunnyland FX/Sprites/enemy-death/enemy-death-1.png.meta
+/Assets/ArT/Misc/Sunnyland FX/Sprites/enemy-death/enemy-death-2.png
+/Assets/ArT/Misc/Sunnyland FX/Sprites/enemy-death/enemy-death-2.png.meta
+/Assets/ArT/Misc/Sunnyland FX/Sprites/enemy-death/enemy-death-3.png
+/Assets/ArT/Misc/Sunnyland FX/Sprites/enemy-death/enemy-death-3.png.meta
+/Assets/ArT/Misc/Sunnyland FX/Sprites/enemy-death/enemy-death-4.png
+/Assets/ArT/Misc/Sunnyland FX/Sprites/enemy-death/enemy-death-4.png.meta
+/Assets/ArT/Misc/Sunnyland FX/Sprites/enemy-death/enemy-death-5.png
+/Assets/ArT/Misc/Sunnyland FX/Sprites/enemy-death/enemy-death-5.png.meta
+/Assets/ArT/Misc/Sunnyland FX/Sprites/enemy-death/enemy-death-6.png
+/Assets/ArT/Misc/Sunnyland FX/Sprites/enemy-death/enemy-death-6.png.meta
+/Assets/ArT/Misc/Sunnyland FX/Sprites/item-feedback/item-feedback-1.png
+/Assets/ArT/Misc/Sunnyland FX/Sprites/item-feedback/item-feedback-1.png.meta
+/Assets/ArT/Misc/Sunnyland FX/Sprites/item-feedback/item-feedback-2.png
+/Assets/ArT/Misc/Sunnyland FX/Sprites/item-feedback/item-feedback-2.png.meta
+/Assets/ArT/Misc/Sunnyland FX/Sprites/item-feedback/item-feedback-3.png
+/Assets/ArT/Misc/Sunnyland FX/Sprites/item-feedback/item-feedback-3.png.meta
+/Assets/ArT/Misc/Sunnyland FX/Sprites/item-feedback/item-feedback-4.png
+/Assets/ArT/Misc/Sunnyland FX/Sprites/item-feedback/item-feedback-4.png.meta
+/Assets/ArT/Misc/Sunnyland FX/Sprites/enemy-death.meta
+/Assets/ArT/Misc/Sunnyland FX/Sprites/item-feedback.meta
+/Assets/ArT/Misc/Sunnyland FX/Spritesheets/enemy-deadth.png
+/Assets/ArT/Misc/Sunnyland FX/Spritesheets/enemy-deadth.png.meta
+/Assets/ArT/Misc/Sunnyland FX/Spritesheets/item-feedback.png
+/Assets/ArT/Misc/Sunnyland FX/Spritesheets/item-feedback.png.meta
+/Assets/ArT/Misc/Sunnyland FX/Previews.meta
+/Assets/ArT/Misc/Sunnyland FX/Sprites.meta
+/Assets/ArT/Misc/Sunnyland FX/Spritesheets.meta
+/Assets/ArT/Misc/Sunnyland items/Previews/cherry.gif
+/Assets/ArT/Misc/Sunnyland items/Previews/cherry.gif.meta
+/Assets/ArT/Misc/Sunnyland items/Previews/gem.gif
+/Assets/ArT/Misc/Sunnyland items/Previews/gem.gif.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-1.png
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-1.png.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-2.png
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-2.png.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-3.png
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-3.png.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-4.png
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-4.png.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-5.png
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-5.png.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-6.png
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-6.png.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-7.png
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry/cherry-7.png.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/gem/gem-1.png
+/Assets/ArT/Misc/Sunnyland items/Sprites/gem/gem-1.png.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/gem/gem-2.png
+/Assets/ArT/Misc/Sunnyland items/Sprites/gem/gem-2.png.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/gem/gem-3.png
+/Assets/ArT/Misc/Sunnyland items/Sprites/gem/gem-3.png.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/gem/gem-4.png
+/Assets/ArT/Misc/Sunnyland items/Sprites/gem/gem-4.png.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/gem/gem-5.png
+/Assets/ArT/Misc/Sunnyland items/Sprites/gem/gem-5.png.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/cherry.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites/gem.meta
+/Assets/ArT/Misc/Sunnyland items/Spritesheets/cherry.png
+/Assets/ArT/Misc/Sunnyland items/Spritesheets/cherry.png.meta
+/Assets/ArT/Misc/Sunnyland items/Spritesheets/gem.png
+/Assets/ArT/Misc/Sunnyland items/Spritesheets/gem.png.meta
+/Assets/ArT/Misc/Sunnyland items/Previews.meta
+/Assets/ArT/Misc/Sunnyland items/Sprites.meta
+/Assets/ArT/Misc/Sunnyland items/Spritesheets.meta
+/Assets/ArT/Misc/Sunnyland FX.meta
+/Assets/ArT/Misc/Sunnyland items.meta
+/Assets/ArT/Animation.meta
+/Assets/ArT/Characters.meta
+/Assets/ArT/environment.meta
+/Assets/ArT/Misc.meta
+/Assets/pread/arms.prefab
+/Assets/pread/arms.prefab.meta
+/Assets/Prefabs/Bullet.prefab
+/Assets/Prefabs/Bullet.prefab.meta
+/Assets/Prefabs/Enemy.prefab
+/Assets/Prefabs/Enemy.prefab.meta
+/Assets/Scripts/CameraFollow2D.cs
+/Assets/Scripts/CameraFollow2D.cs.meta
+/Assets/Scripts/DeadModule.cs
+/Assets/Scripts/DeadModule.cs.meta
+/Assets/Scripts/EnemyAnimationController.cs
+/Assets/Scripts/EnemyAnimationController.cs.meta
+/Assets/Scripts/EnemyAttackModule.cs
+/Assets/Scripts/EnemyAttackModule.cs.meta
+/Assets/Scripts/EnemyHealthPresenter.cs
+/Assets/Scripts/EnemyHealthPresenter.cs.meta
+/Assets/Scripts/EnemyMovement.cs
+/Assets/Scripts/EnemyMovement.cs.meta
+/Assets/Scripts/EnemyPool.cs
+/Assets/Scripts/EnemyPool.cs.meta
+/Assets/Scripts/EnemySpawner.cs
+/Assets/Scripts/EnemySpawner.cs.meta
+/Assets/Scripts/EnemyStatus.cs
+/Assets/Scripts/EnemyStatus.cs.meta
+/Assets/Scripts/EnemyUnit.cs
+/Assets/Scripts/EnemyUnit.cs.meta
+/Assets/Scripts/GameManager.cs
+/Assets/Scripts/GameManager.cs.meta
+/Assets/Scripts/GroundTileObstacleSpawner.cs
+/Assets/Scripts/GroundTileObstacleSpawner.cs.meta
+/Assets/Scripts/HealthBarView.cs
+/Assets/Scripts/HealthBarView.cs.meta
+/Assets/Scripts/InfiniteGroundController.cs
+/Assets/Scripts/InfiniteGroundController.cs.meta
+/Assets/Scripts/PlayerAnimationController2D.cs
+/Assets/Scripts/PlayerAnimationController2D.cs.meta
+/Assets/Scripts/PlayerHealthPresenter.cs
+/Assets/Scripts/PlayerHealthPresenter.cs.meta
+/Assets/Scripts/PlayerMovement.cs
+/Assets/Scripts/PlayerMovement.cs.meta
+/Assets/Scripts/PlayerStatus.cs
+/Assets/Scripts/PlayerStatus.cs.meta
+/Assets/Scripts/PlayerUnit.cs
+/Assets/Scripts/PlayerUnit.cs.meta
+/Assets/Scripts/PooledEnemy.cs
+/Assets/Scripts/PooledEnemy.cs.meta
+/Assets/Scripts/Projectile.cs
+/Assets/Scripts/Projectile.cs.meta
+/Assets/Scripts/WeaponSlot.cs
+/Assets/Scripts/WeaponSlot.cs.meta
+/Assets/Scripts/WeaponSlotController.cs
+/Assets/Scripts/WeaponSlotController.cs.meta
+/Assets/Settings/DefaultVolumeProfile.asset
+/Assets/Settings/DefaultVolumeProfile.asset.meta
+/Assets/Settings/InputSystem_Actions.inputactions
+/Assets/Settings/InputSystem_Actions.inputactions.meta
+/Assets/Settings/UniversalRenderPipelineGlobalSettings.asset
+/Assets/Settings/UniversalRenderPipelineGlobalSettings.asset.meta
+/Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+/Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta
+/Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt
+/Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt.meta
+/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset.meta
+/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat
+/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Drop Shadow.mat.meta
+/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset.meta
+/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat
+/Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat.meta
+/Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset
+/Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset.meta
+/Assets/TextMesh Pro/Resources/Fonts & Materials.meta
+/Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt
+/Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt.meta
+/Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt
+/Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt.meta
+/Assets/TextMesh Pro/Resources/Style Sheets.meta
+/Assets/TextMesh Pro/Resources/TMP Settings.asset
+/Assets/TextMesh Pro/Resources/TMP Settings.asset.meta
+/Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl
+/Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl.meta
+/Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader
+/Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader
+/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader
+/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF SpaceWarp.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF SpaceWarp.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF SSD SpaceWarp.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF SSD SpaceWarp.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph
+/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph
+/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SpaceWarp.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SpaceWarp.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD SpaceWarp.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD SpaceWarp.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader
+/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph
+/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph.meta
+/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph
+/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph.meta
+/Assets/TextMesh Pro/Shaders/TMP_Sprite.shader
+/Assets/TextMesh Pro/Shaders/TMP_Sprite.shader.meta
+/Assets/TextMesh Pro/Shaders/TMPro.cginc
+/Assets/TextMesh Pro/Shaders/TMPro.cginc.meta
+/Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc
+/Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc.meta
+/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc
+/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta
+/Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc
+/Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc.meta
+/Assets/TextMesh Pro/Fonts.meta
+/Assets/TextMesh Pro/Resources.meta
+/Assets/TextMesh Pro/Shaders.meta
+/Assets/Welcome/2d-template.png
+/Assets/Welcome/2d-template.png.meta
+/Assets/Welcome/NewWelcomePage.asset
+/Assets/Welcome/NewWelcomePage.asset.meta
+/Assets/Welcome/TutorialProjectSettings.asset
+/Assets/Welcome/TutorialProjectSettings.asset.meta
+/Assets/Welcome/Unity.2D.Welcome.asmdef
+/Assets/Welcome/Unity.2D.Welcome.asmdef.meta
+/Assets/Welcome/Welcome2DScript.asset
+/Assets/Welcome/Welcome2DScript.asset.meta
+/Assets/Welcome/Welcome2DScript.cs
+/Assets/Welcome/Welcome2DScript.cs.meta
+/Assets/_Recovery.meta
+/Assets/ArT.meta
+/Assets/pread.meta
+/Assets/Prefabs.meta
+/Assets/Scripts.meta
+/Assets/TextMesh Pro.meta
+/Assets/Welcome.meta
+/.idea/projectSettingsUpdater.xml
+/.idea/workspace.xml
